@@ -1,0 +1,12 @@
+Dimensão: 4
+Pedras: 4
+Frutas de Ouro (Total): 4
+Frutas de Ouro (Inicial): 4
+Frutas de Agilidade (Total): 3
+Frutas de Agilidade (Inicial): 3
+Frutas de Força (Total): 2
+Frutas de Força (Inicial): 2
+Frutas de Antídoto (Total): 1
+Frutas de Antídoto (Inicial): 1
+Capacidade da Mochila: 25
+Porcentagem de Frutas Bichadas: 10

@@ -1,0 +1,11 @@
+dimensao 5
+pedras 4
+frutasOuro 10 5
+frutasAgilidade 5 5
+frutasForca 1 1
+frutasAntidoto 1 1
+frutasAmora 1 1
+frutasAcerola 1 1
+frutasGoiaba 1 1
+capacidadeMochila 1
+porcentagemBichadas 1
